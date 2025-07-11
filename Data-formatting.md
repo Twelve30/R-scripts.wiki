@@ -2,7 +2,7 @@
 
 The page shows how the data supposed to look like for some of the more complex scripts
 
-The data should be in the exact same format as the images below for the scripts to work. If not, the scripts and/or the data will need to be changed
+The data should be in the exact same format as the images below for the scripts to work out of the box without any modifications. If not, the scripts and/or the data will need to be edited to fit the scripts
 
 ### MultiScatter.R
 
